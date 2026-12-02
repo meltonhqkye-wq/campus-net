@@ -1,0 +1,15 @@
+# ── 凭据：DPAPI 加密的密码，绝不入库
+credential.dpapi
+*.dpapi
+
+# ── 本地配置：含真实学号与校园网地址
+config.json
+
+# ── 运行时数据：日志与上次状态里含真实 IP
+campus-net.log
+.laststate
+
+# ── 系统杂项
+Thumbs.db
+desktop.ini
+.DS_Store

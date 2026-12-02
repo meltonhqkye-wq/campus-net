@@ -1,0 +1,12 @@
+{
+    "account": "YOUR_STUDENT_ID",
+    "adapter": "以太网",
+    "portalIp": "10.0.0.1",
+    "portalPort": 801,
+    "acIp": "10.0.0.1",
+    "probeUrl": "http://connect.rom.miui.com/generate_204",
+    "endpoint": "portal",
+    "isp": 0,
+    "mac": "000000000000",
+    "jsVersion": "3.3.2"
+}
